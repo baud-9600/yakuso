@@ -52,7 +52,7 @@ fun SettingsScreen(onBack: () -> Unit, onAbout: () -> Unit) {
         }
         Box(Modifier.weight(1f)) {
             PagedColumn(contentPadding = PaddingValues(start = 20.dp, end = 12.dp)) {
-                item(key = "dark") {
+                if (DarkMode.ownSwitch(context)) item(key = "dark") {
                     SwitchRow(
                         title = stringResource(R.string.settings_dark),
                         checked = DarkMode.on,
