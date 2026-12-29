@@ -30,6 +30,7 @@ fun AboutDialog(onDismiss: () -> Unit) {
             add(AboutSection(stringResource(R.string.privacy_rights_title), stringResource(R.string.privacy_rights)))
             add(AboutSection(stringResource(R.string.privacy_basis_title), stringResource(R.string.privacy_basis)))
             add(AboutSection(null, stringResource(R.string.privacy_kept)))
+            add(AboutSection(null, stringResource(R.string.privacy_home)))
             add(AboutSection(stringResource(R.string.about_terms_heading), stringResource(R.string.about_terms_licence)))
             add(AboutSection(null, stringResource(R.string.about_terms)))
             add(AboutSection(null, stringResource(R.string.legal_updated)))
