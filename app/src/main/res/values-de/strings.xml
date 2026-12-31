@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Herbal</string>
+
+    <!-- Herbs: the start screen -->
+    <string name="herbs_title">Kräuter</string>
+    <string name="herbs_search">Kräuter suchen</string>
+    <string name="herbs_no_match">Kein Kraut mit diesem Namen.</string>
+    <string name="herbs_cd_serious">Ernste Warnung</string>
+    <string name="caution_mark">⚠</string>
+    <string name="cd_settings">Einstellungen</string>
+    <string name="cd_about">Über</string>
+    <string name="cd_back">Zurück</string>
+    <!-- The line of doors over the search field -->
+    <string name="door_finder">Finder</string>
+    <string name="door_timer">Timer</string>
+    <string name="door_journal">Tagebuch</string>
+    <string name="door_cupboard">Vorratsschrank</string>
+    <!-- The small mark on a list row for an herb that is in the cupboard -->
+    <string name="cupboard_mark">✓</string>
+    <string name="herbs_cd_in_cupboard">In deinem Vorratsschrank</string>
+
+    <!-- One herb's page, in the order it is read -->
+    <string name="herb_draft">Entwurfstext, noch nicht geprüft.</string>
+    <string name="herb_dont_take">Nimm das nicht ein</string>
+    <string name="herb_cautions">Warnhinweise</string>
+    <string name="herb_serious_cautions">⚠ Dieses Kraut hat ernste Warnhinweise. Lies sie gegen Ende dieser Seite, bevor du es anwendest.</string>
+    <string name="severity_avoid">Meiden:</string>
+    <string name="severity_note">Hinweis:</string>
+    <string name="herb_interacts_with">Es kann wechselwirken mit</string>
+    <string name="herb_ask_pharmacist">Wenn du irgendein Medikament nimmst, frag deine Apothekerin oder deinen Arzt, bevor du es anwendest.</string>
+    <string name="herb_traditionally">Traditionell verwendet bei</string>
+    <string name="herb_research">Was die Forschung sagt:</string>
+    <string name="herb_prepare">Zubereitung</string>
+    <string name="prep_infusion">Ein Aufguss: heißes Wasser darübergießen und ziehen lassen.</string>
+    <string name="prep_decoction">Ein Absud: im Wasser köcheln lassen.</string>
+    <string name="prep_water">Wasser:</string>
+    <string name="prep_steep">Ziehzeit:</string>
+    <string name="prep_simmer">Köcheln:</string>
+    <!-- Fahrenheit first, then Celsius: "212 °F (100 °C)". -->
+    <string name="prep_temp">%1$d °F (%2$d °C)</string>
+    <string name="prep_minutes">%1$d bis %2$d Minuten</string>
+    <string name="herb_about_plant">Die Pflanze</string>
+    <string name="herb_latin">Lateinischer Name:</string>
+    <string name="herb_parts">Verwendete Teile:</string>
+    <string name="herb_taste">Geschmack:</string>
+    <string name="herb_also_called">Auch genannt:</string>
+    <string name="herb_sources">Quellen</string>
+    <string name="herb_source_adapted">angepasst, nicht zitiert</string>
+    <string name="list_and">und</string>
+    <string name="herb_in_cupboard">In deinem Vorratsschrank.</string>
+    <string name="herb_in_cupboard_low">In deinem Vorratsschrank, bald aufgebraucht.</string>
+    <string name="herb_brew">Brühen</string>
+    <!-- Between the parts of a row's second line: "Fri, Nov 20 · steeped 5 min" -->
+    <string name="list_separator">\u0020·\u0020</string>
+
+    <!-- Finder -->
+    <string name="finder_title">Finder</string>
+    <string name="finder_everyday">Für Alltagsbeschwerden. Bei allem Ernsthaften oder Anhaltenden geh zum Arzt.</string>
+    <string name="finder_ask_first">Frag zuerst deine Hebamme oder deinen Arzt.</string>
+    <string name="need_sleep">Schlaf</string>
+    <string name="need_calm">Ruhe</string>
+    <string name="need_digestion">Verdauung</string>
+    <string name="need_colds">Erkältung</string>
+    <string name="need_sore_throat">Halsschmerzen</string>
+    <string name="need_nausea">Übelkeit</string>
+    <string name="need_headache">Kopfschmerzen</string>
+    <string name="need_period_cramps">Regelschmerzen</string>
+    <string name="need_pregnancy">Schwangerschaft</string>
+    <string name="need_nursing">Stillzeit</string>
+
+    <!-- Brew timer -->
+    <string name="timer_title">Ziehzeit-Timer</string>
+    <!-- What a screen reader says for the large figures. %1$s is "4:00" -->
+    <string name="timer_cd_left">noch %1$s</string>
+    <string name="timer_ready">Fertig</string>
+    <string name="timer_start">Start</string>
+    <string name="timer_stop">Stopp</string>
+    <string name="timer_less">− 30 s</string>
+    <string name="timer_more">+ 30 s</string>
+    <string name="timer_add_to_journal">Ins Tagebuch eintragen</string>
+    <string name="timer_done">Fertig</string>
+    <string name="timer_remove">Entfernen</string>
+    <string name="timer_remove_armed">Entfernen — erneut tippen</string>
+    <string name="timer_save_own">Diese Einstellung als eigene behalten</string>
+    <string name="timer_save_own_title">Benenne diese Einstellung</string>
+    <string name="timer_save_own_hint">Name</string>
+    <!-- %1$s is "4" or "2:30" -->
+    <string name="timer_minutes_one">%1$s Min.</string>
+    <string name="timer_minutes_range">%1$s bis %2$s Min.</string>
+    <!-- "4 min · 212 °F (100 °C)" -->
+    <string name="timer_detail">%1$s · %2$s</string>
+    <string name="timer_problem_notifications">Benachrichtigungen sind aus, daher kann der Timer nicht klingeln.</string>
+    <string name="timer_problem_exact">Exakte Alarme sind nicht erlaubt, daher klingelt der Timer möglicherweise verspätet.</string>
+    <string name="timer_turn_on">Einschalten</string>
+    <string name="timer_allow">Erlauben</string>
+    <string name="timer_cannot_open">Dieses Telefon hat dafür keine Einstellungsseite.</string>
+    <string name="preset_green">Grüner Tee</string>
+    <string name="preset_black">Schwarzer Tee</string>
+    <string name="preset_herbal">Kräuteraufguss</string>
+    <string name="preset_decoction">Absud</string>
+    <string name="ring_title">Dein Tee ist fertig</string>
+    <!-- %1$s is what was brewing, %2$s its minutes ("4", "2:30") -->
+    <string name="ring_text">%1$s, %2$s Min.</string>
+    <!-- Under a minute. %1$s is what was brewing, %2$d its seconds: "Chamomile, 30 s" -->
+    <string name="ring_text_seconds">%1$s, %2$d s</string>
+    <string name="ring_stop">Stopp</string>
+    <string name="channel_ringing">Ziehzeit-Timer klingelt</string>
+    <string name="channel_ringing_about">Der Alarm, wenn ein Aufguss fertig ist. Die App spielt den Ton selbst ab, mit der Alarmlautstärke.</string>
+    <string name="channel_ring_fallback">Ziehzeit-Timer, ohne die App</string>
+    <string name="channel_ring_fallback_about">Wird nur genutzt, wenn die App den Alarm nicht selbst abspielen kann: Dann klingelt diese Benachrichtigung.</string>
+    <string name="channel_ready">Tee fertig</string>
+    <string name="channel_ready_about">Bleibt nach dem Ende des Alarms, bis du nachschaust.</string>
+    <string name="dialog_cancel">Abbrechen</string>
+    <string name="dialog_save">Speichern</string>
+
+    <!-- Journal -->
+    <string name="journal_title">Tagebuch</string>
+    <string name="journal_add">Eintrag hinzufügen</string>
+    <string name="journal_empty">Noch nichts hier. Wenn der Ziehzeit-Timer fertig ist, bietet er an, die Tasse hier einzutragen.</string>
+    <!-- %1$s is "4" or "2:30" -->
+    <string name="journal_steeped">%1$s Min. gezogen</string>
+    <string name="journal_rating">%1$d von 5</string>
+    <string name="entry_new_title">Neuer Eintrag</string>
+    <string name="entry_title">Eintrag</string>
+    <string name="entry_what">Kraut oder Tee</string>
+    <string name="entry_what_hint">Aus dem Buch oder in eigenen Worten</string>
+    <!-- A herb from the book offered under the name field. %1$s is its name -->
+    <string name="entry_from_book">%1$s, aus dem Buch</string>
+    <string name="entry_day">Tag</string>
+    <string name="entry_steep">Gezogen, in Minuten</string>
+    <string name="entry_steep_hint">4 oder 2:30</string>
+    <string name="entry_rating">Wie es war, 1 bis 5</string>
+    <string name="entry_note">Ein paar Worte</string>
+    <string name="entry_note_hint">Geschmack, wie es lief</string>
+    <string name="entry_done">Fertig</string>
+    <string name="entry_delete">Diesen Eintrag löschen</string>
+    <string name="entry_delete_armed">Diesen Eintrag löschen — erneut tippen</string>
+    <string name="date_today">Heute</string>
+    <string name="date_day_earlier">Tag davor</string>
+    <string name="date_day_later">Tag danach</string>
+    <string name="date_month_earlier">Monat davor</string>
+    <string name="date_clear">Nicht angegeben</string>
+
+    <!-- Cupboard -->
+    <string name="cupboard_title">Vorratsschrank</string>
+    <string name="cupboard_add">Zum Vorratsschrank hinzufügen</string>
+    <string name="cupboard_empty">Noch nichts im Vorratsschrank. Füge die Kräuter und Tees hinzu, die du hast, und ihre Seiten werden es anzeigen.</string>
+    <!-- %1$s is a day, "Nov 2" -->
+    <string name="cupboard_bought">Gekauft am %1$s</string>
+    <string name="cupboard_running_low">Bald aufgebraucht</string>
+    <string name="cupboard_new_title">Zum Vorratsschrank hinzufügen</string>
+    <string name="cupboard_item_title">Im Vorratsschrank</string>
+    <string name="cupboard_what">Kraut oder Tee</string>
+    <string name="cupboard_bought_label">Gekauft</string>
+    <string name="cupboard_bought_unsaid">Nicht angegeben</string>
+    <string name="cupboard_delete">Aus dem Vorratsschrank nehmen</string>
+    <string name="cupboard_delete_armed">Herausnehmen — erneut tippen</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_dark">Dunkelmodus</string>
+    <string name="settings_export">Kopie aufbewahren</string>
+    <string name="settings_export_note">Das Tagebuch, den Vorratsschrank und deine eigenen Timer-Einstellungen als eine Datei, gespeichert, wo du willst.</string>
+    <string name="settings_import">Kopie wieder einlesen</string>
+    <string name="settings_import_note">Fügt hinzu, was noch nicht hier ist. Nichts wird gelöscht und nichts überschrieben.</string>
+    <string name="export_saved">Die Kopie ist gespeichert.</string>
+    <string name="export_failed">Die Kopie konnte nicht gespeichert werden.</string>
+    <string name="import_could_not_open">Diese Datei konnte nicht geöffnet werden.</string>
+    <string name="import_too_big">Diese Datei ist zu groß für eine Kopie aus Herbal.</string>
+    <string name="import_failed">Diese Kopie konnte nicht eingelesen werden. Nichts wurde geändert.</string>
+    <string name="import_not_a_backup">Das sieht nicht wie eine Kopie aus Herbal aus.</string>
+    <string name="import_nothing">Nichts in dieser Datei zum Einlesen.</string>
+    <string name="import_all_here">Alles aus dieser Kopie war schon hier.</string>
+    <plurals name="import_added">
+        <item quantity="one">%d hinzugefügt.</item>
+        <item quantity="other">%d hinzugefügt.</item>
+    </plurals>
+    <!-- Its own sentence after the first, so it starts with a space -->
+    <string name="import_already_here">\u0020%1$d waren schon hier.</string>
+
+    <!-- About -->
+    <string name="about_title">薬草 Herbal %1$s</string>
+    <string name="about_what_it_is">Ein kleines Kräuterbuch für Tee: Wer welches nicht einnehmen sollte, wofür es traditionell verwendet wird und was die Forschung sagt, und wie man es zubereitet. Es funktioniert ohne Verbindung.</string>
+    <string name="about_safety_heading">Kein medizinischer Rat</string>
+    <string name="safety_disclaimer">Diese App ist ein Nachschlagewerk, kein medizinischer Rat. Sie kann dir nicht sagen, ob ein Kraut für dich sicher ist. Kräuter können mit Medikamenten wechselwirken und manchen Menschen schaden, besonders in Schwangerschaft und Stillzeit. Wenn du irgendein Medikament nimmst, schwanger bist oder stillst oder dich unwohl fühlst, frag zuerst deinen Arzt, deine Hebamme oder deine Apotheke. Bei allem Ernsthaften oder Anhaltenden geh zum Arzt.</string>
+    <string name="about_sources_heading">Quellen</string>
+    <string name="about_sources">Die Warnhinweise und Forschungszeilen sind nach den Seiten Herbs at a Glance des US National Center for Complementary and Integrative Health (nccih.nih.gov) geschrieben und, wo es keine Seite gibt, nach LiverTox und LactMed der National Institutes of Health und der US Food and Drug Administration. Diese sind Werke der US-Regierung und gemeinfrei; der Wortlaut in dieser App ist eigener. Wo sie schweigen, stützen sich manche traditionellen Verwendungen auf Wikipedia-Artikel (CC BY-SA 4.0) und manche Notizen zu Schwangerschaft und Stillzeit auf frei zugängliche Fachartikel (CC BY). Jede wird auf der Seite ihres Krauts mit Autoren und Lizenz genannt und ist angepasst, nicht zitiert; angepasster Wikipedia-Text wird unter CC BY-SA 4.0 geteilt. Die Seite jedes Krauts listet ihre Quellen auf.</string>
+    <string name="about_privacy_heading">Datenschutz</string>
+    <string name="about_privacy">Nichts, was du in der App tust, verlässt dieses Telefon. Dein Tagebuch, dein Vorratsschrank und deine eigenen Timer-Einstellungen werden auf dem Telefon gehalten, und eine Kopie geht nur dorthin, wo du sie speicherst. Die App hat keine Internetberechtigung und kann nicht online gehen. „Feed the llamas“ in Über und eine Quellenadresse auf einer Krautseite öffnen sich nur in deinem Browser, wenn du darauf tippst.</string>
+    <string name="about_privacy_close">Es gibt keine Werbung, keine Analysen und kein Tracking.</string>
+    <string name="about_terms_heading">Bedingungen</string>
+    <string name="about_terms_licence">Diese App ist freie Software unter der GNU General Public License, ausschließlich Version 3. Sie kommt ohne Gewährleistung: Nutze sie auf eigenes Risiko.</string>
+    <string name="about_terms">Dieses Buch ist Information, kein Rat. Du entscheidest, und du bist verantwortlich für das, was du damit tust. Eine Spende über „Feed the llamas“ ist freiwillig und schaltet nichts frei: Die App ist mit oder ohne Spende dieselbe.</string>
+    <string name="about_feed_the_llamas">Feed the llamas</string>
+    <string name="about_no_browser_address">Kein Browser installiert. Die Adresse ist %1$s.</string>
+    <string name="about_close">Schließen</string>
+
+    <!-- Licenses -->
+    <string name="licences_title">Lizenzen</string>
+    <string name="licences_back">Zurück</string>
+    <string name="licences_source_head">Quellcode</string>
+    <string name="licences_no_text">%s braucht hier keinen Lizenztext.</string>
+    <string name="licences_licence">Herbal ist freie Software: GPL-3.0-only, Urheber wander wildwood. Worauf es aufbaut, behält seine eigenen Lizenzen, unten aufgeführt.</string>
+    <string name="licences_full_head">Vollständige Texte</string>
+    <string name="licences_full_gpl">GNU General Public License v3 (vollständiger Text)</string>
+    <string name="licences_full_apache">Apache License 2.0 (vollständiger Text)</string>
+    <string name="licences_full_ofl">SIL Open Font License 1.1 (vollständiger Text)</string>
+    <string name="licences_full_ccby">Creative Commons Attribution 4.0 (vollständiger Text)</string>
+    <string name="licences_full_ccby3">Creative Commons Attribution 3.0 (vollständiger Text)</string>
+    <string name="licences_full_ccbysa">Creative Commons Attribution-ShareAlike 4.0 (vollständiger Text)</string>
+
+    <!-- shared-about: contact row + privacy section (edit in /opt/projects/shared-about) -->
+    <string name="about_write_to">An %1$s schreiben</string>
+    <string name="about_no_mail_app">Keine E-Mail-App installiert. Die Adresse ist %1$s.</string>
+    <!-- shared-about: what a screen reader says for an About drawer, the heading passed in -->
+    <string name="about_open_drawer">%1$s öffnen</string>
+    <string name="about_close_drawer">%1$s schließen</string>
+    <string name="about_intro_head">Was sie tut</string>
+    <string name="about_contact_head">Kontakt</string>
+    <string name="about_links_head">Links</string>
+    <string name="privacy_who_title">Wer wir sind</string>
+    <string name="privacy_who">Diese App wird von wander wildwood gemacht, einem unabhängigen Entwickler: eine Person, kein Unternehmen. Damit ist wander wildwood der Verantwortliche für alles, was die App selbst verarbeitet, und das ist sehr wenig: Was du eingibst, bleibt auf diesem Telefon, es sei denn, du sendest es selbst irgendwohin. Die App sendet nichts hinaus: Sie hat keine Internetberechtigung. Nichts kommt beim Entwickler an.</string>
+    <string name="privacy_contact_title">Wie du uns erreichst</string>
+    <string name="privacy_contact">Schreib an email@wanderthe.dev, zu deinen Daten oder zu allem anderen.</string>
+    <string name="privacy_rights_title">Deine Rechte</string>
+    <string name="privacy_rights">Nach der DSGVO kannst du verlangen, die über dich gespeicherten Daten einzusehen, sie berichtigen oder löschen zu lassen, ihre Nutzung einzuschränken oder ihr zu widersprechen, eine Kopie mitzunehmen, eine Einwilligung zu widerrufen und dich bei einer Datenschutzbehörde zu beschweren. Da die App das, was sie speichert, nur auf deinem Telefon hält, kannst du das meiste selbst tun: lösche die App-Daten in den Android-Einstellungen oder deinstalliere die App.</string>
+    <string name="privacy_basis_title">Rechtsgrundlage und Speicherdauer</string>
+    <string name="privacy_basis">Die App gibt dem Entwickler keine personenbezogenen Daten, daher braucht der Entwickler dafür keine Rechtsgrundlage nach der DSGVO. Was die App auf diesem Telefon tut, tut sie für dich und deine eigene Nutzung.</string>
+    <string name="privacy_kept">Was die App auf diesem Telefon speichert, bleibt, bis du es löschst, die App-Daten in den Android-Einstellungen löschst oder die App deinstallierst. Alles, was außerhalb der App gespeichert, geteilt oder synchronisiert wird, bleibt dort, bis es dort entfernt wird.</string>
+    <string name="privacy_home">Wenn Home, der Launcher des Autors, auf dem Telefon ist, folgt die App seinem Dunkelmodus-Schalter. Sie fragt Home nur, ob der Dunkelmodus an ist, und die Antwort bleibt auf dem Telefon.</string>
+    <string name="legal_updated">Zuletzt aktualisiert am 29. Dezember 2026.</string>
+    <!-- /shared-about -->
+    <string name="page_arrow_previous">Vorherige Seite</string>
+    <string name="page_arrow_next">Nächste Seite</string>
+    <string name="selection_more">Mehr</string>
+</resources>
